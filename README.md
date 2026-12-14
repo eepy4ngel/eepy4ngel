@@ -1,16 +1,17 @@
-## Hi there 👋
+<img width="735" height="432" alt="image" src="https://github.com/user-attachments/assets/6cbaf664-20eb-4bdc-a0c6-c8cc6c50b50b"
+ />
 
-<!--
-**eepy4ngel/eepy4ngel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+hi !!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⋆˚࿔ call me rye !!
+
+⋆˚꩜｡ check out my strawpage to know more about me!!
+
+he/she/they ˚. ᵎᵎ
+
+- ╰┈➤ [new straw wip!](https://cloudexe.straw.page)  (˶°ㅁ°) !!
+
+not done yet! but you can go check it out!
+
+
