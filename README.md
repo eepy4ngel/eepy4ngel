@@ -12,5 +12,5 @@
 
 not done yet! but you can go check it out!
 
-[ata!](https://eepy.atabook.org/)
+-  ╰┈➤  [ata!](https://eepy.atabook.org/)  
 
