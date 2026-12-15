@@ -2,13 +2,11 @@
  />
 
 
-hi !!
+ 𐙚 hi !!
 
-⋆˚࿔ call me rye !!
+⋆˚࿔ call me rye or airi!!
 
 ⋆˚꩜｡ check out my strawpage to know more about me!!
-
-he/she/they ˚. ᵎᵎ
 
 - ╰┈➤ [new straw wip!](https://cloudexe.straw.page)  (˶°ㅁ°) !!
 
